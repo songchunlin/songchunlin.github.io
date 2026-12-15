@@ -38,7 +38,7 @@
 
   function setPlaying(value) {
     playing = value;
-    playback.textContent = playing ? 'Pause' : 'Resume';
+    playback.classList.toggle('paused', !playing);
     playback.setAttribute('aria-label', playing ? 'Pause slideshow' : 'Resume slideshow');
     schedule();
   }

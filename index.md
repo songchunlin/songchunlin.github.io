@@ -9,7 +9,12 @@ slideshow: true
     <img src="/media/photos/river.jpg" width="1440" height="600" fetchpriority="high" alt="Yellow River source region">
   </picture>
   <div class="slide-controls" hidden>
-    <button type="button" class="playback" aria-label="Pause slideshow">Pause</button>
+    <button type="button" class="playback" aria-label="Pause slideshow">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+        <path class="pause-icon" d="M6 4h4v16H6zM14 4h4v16h-4z"></path>
+        <path class="resume-icon" d="M6 4l14 8-14 8z"></path>
+      </svg>
+    </button>
     <button type="button" class="back" aria-label="Previous photograph">‹</button>
     <div class="dots"></div>
     <button type="button" class="forward" aria-label="Next photograph">›</button>
