@@ -1,0 +1,13 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% assign entries = site.pages | concat: site.posts | sort: 'url' %}
+{% for entry in entries %}
+  {% if entry.layout and entry.sitemap != false and entry.url contains '/' %}
+  <url><loc>{{ entry.url | absolute_url | xml_escape }}</loc></url>
+  {% endif %}
+{% endfor %}
+</urlset>

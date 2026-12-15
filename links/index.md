@@ -1,11 +1,11 @@
 ---
+seo_title: Research Labs and Scientists | Chunlin Song Lab
+description: Explore links to researchers and laboratories working on biogeochemistry, hydrology and aquatic ecosystems.
 title: Links
 layout: page
 ---
 
----
-
-## Labs and Scientists
+# Labs and Scientists
 
 - [Raymond Biogeochemistry Lab at Yale](http://environment.yale.edu/raymond-lab/){:target="_blank"} 
 - [David Butman's Ecosystem Biogeochemistry Group at UW](http://www.thebutmanlab.com/){:target="_blank"}

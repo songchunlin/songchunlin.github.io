@@ -1,6 +1,7 @@
 ---
+seo_title: Lab News | Chunlin Song Research Group
+description: Follow publications, field research and student milestones in Chunlin Song’s Cryosphere Hydro-Biogeochemistry Lab at Sichuan University.
 layout: page
-description: Recent papers, student milestones and news from Chunlin Song’s research group.
 title: News
 ---
 
@@ -20,7 +21,7 @@ title: News
 - Chunlin Song attended the EGU26 meeting in Vienna from May 3–9 and [presented a talk on the temperature dependence of methane emissions in cryosphere lakes](https://meetingorganizer.copernicus.org/EGU26/EGU26-4659.html) in session BG4.4: *Dynamics of Greenhouse Gases (CH<sub>4</sub>, N<sub>2</sub>O, CO<sub>2</sub>) in Aquatic Environments*.
 
 ### April
-- We are happy to welcome incoming PhD students Hongqiao Chen to join our group this fall.
+- We are happy to welcome incoming PhD student Hongqiao Chen to join our group this fall.
 - Our commentary paper on mitigating permafrost carbon release, led by Chunlin Song, has been accepted by *Science Bulletin*.
 
 

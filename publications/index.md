@@ -1,6 +1,7 @@
 ---
+seo_title: Publications | Chunlin Song, Sichuan University
+description: Read selected papers by Chunlin Song and collaborators on inland waters, carbon cycling and sediment transport, and access tools for greenhouse gas calculations.
 layout: page
-description: Selected publications by Chunlin Song and collaborators on inland waters and the changing cryosphere.
 title: Publications
 ---
 
@@ -19,8 +20,8 @@ First Author (I led the work) and Corresponding Author Papers (I conceived and d
 - **Song, C.**, Wang, G.\*, Haghipour, N., & Raymond, P. A. (2020). Warming and monsoonal climate lead to a large export of millennial-aged carbon from permafrost catchments of the Qinghai-Tibet Plateau. **_Environmental Research Letters_**, 15(7): 074012. <https://doi.org/10.1088/1748-9326/ab83ac>
 - **Song, C.,** Wang, G.\*, Mao, T., Huang, K., Sun, X., Hu, Z., Chang, R., Chen, X., Raymond, P. A. (2020). Spatiotemporal variability and sources of DIC in permafrost catchments of the Yangtze River source region: insights from stable carbon isotope and water chemistry. **_Water Resources Research_**, 56(1): e2019WR025343. <https://doi.org/10.1029/2019WR025343>
 - **Song, C.,** Wang, G.\*, Hu, Z., Zhang, T., Huang, K., Chen, X., & Li, Y. (2020). Net ecosystem carbon budget of a grassland ecosystem in central Qinghai-Tibet Plateau: Integrating terrestrial and aquatic carbon fluxes at catchment scale. **_Agricultural and Forest Meteorology_**, _290_, 108021, <https://doi.org/10.1016/j.agrformet.2020.108021>
-- Wang, Y., Li, Y., Wang, G., Li, Y., Sun, X., Wang, W., **Song, C.\*** (2025). Diverse Altitudinal Patterns and Drivers of Greenhouse Gas Dynamics in Southwest China Alpine Streams and Rivers. **_Journal of Geophysical Research – Biogeosciences_**, 130(2),e2024JG008458. https://doi.org/10.1029/ 2024JG008458.
-- Li, Y., Wang, G., Wang, W., Sun, X., Li, Y., Xiao, J., Xie, W., Ding, J., **Song, C.\*** (2025). Ultraviolet radiation stimulates the degradability of groundwater-fed DOC during the baseflow period of streams on the Qinghai-Tibet Plateau permafrost region. **_Journal of Hydrology_**, 653, 132751, https://doi.org/10.1016/j.jhydrol.2025.132751.
+- Wang, Y., Li, Y., Wang, G., Li, Y., Sun, X., Wang, W., **Song, C.\*** (2025). Diverse Altitudinal Patterns and Drivers of Greenhouse Gas Dynamics in Southwest China Alpine Streams and Rivers. **_Journal of Geophysical Research – Biogeosciences_**, 130(2),e2024JG008458. <https://doi.org/10.1029/2024JG008458>
+- Li, Y., Wang, G., Wang, W., Sun, X., Li, Y., Xiao, J., Xie, W., Ding, J., **Song, C.\*** (2025). Ultraviolet radiation stimulates the degradability of groundwater-fed DOC during the baseflow period of streams on the Qinghai-Tibet Plateau permafrost region. **_Journal of Hydrology_**, 653, 132751, <https://doi.org/10.1016/j.jhydrol.2025.132751>
 - Wang, Y., Wang, G., Sun, X., Li, J., **Song, C.\*** (2024). Spatiotemporal variability of organic carbon in streams and rivers of the Northern Hemisphere cryosphere. **_Science of The Total Environment_**, 906, 167370. <https://doi.org/10.1016/j.scitotenv.2023.167370>
 - Ma, J., Wang, G.\*, **Song, C.\***, Sun, S., Li, J., Deng, Z., Kang, W., Xia, Z. & Liu, L. (2026). Integrating time-series analysis and deep learning methods to reconstruct the long-term retrogressive thaw slumps dynamics in the Qinghai-Tibet Plateau. **_GIScience & Remote Sensing_**, 63(1), 2617753. <https://doi.org/10.1080/15481603.2026.2617753>
 - Li, J., Wang, G.\*, Li, K., Li, Y., Guo, L., **Song, C.\*** (2023). Impacts of climate change and freeze-thaw cycles on water and sediment fluxes in the headwater region of the Yangtze River, Qinghai-Tibet Plateau. **_Catena_**, 227C, 107112. <https://doi.org/10.1016/j.catena.2023.107112>

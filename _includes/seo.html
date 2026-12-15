@@ -1,0 +1,100 @@
+{% assign canonical = page.url | absolute_url %}
+{% assign preview = '/media/photos/river.jpg' | absolute_url %}
+<title>{{ page.seo_title | default: page.title | escape }}</title>
+<meta name="author" content="Chunlin Song">
+{% if page.sitemap == false %}
+<meta name="robots" content="noindex">
+{% else %}
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="{{ canonical | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cryosphere Hydro-Biogeochemistry Lab">
+<meta property="og:title" content="{{ page.seo_title | default: page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ canonical | escape }}">
+<meta property="og:image" content="{{ preview | escape }}">
+<meta property="og:image:width" content="1440">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="The Yellow River winding across the Qinghai–Tibet Plateau">
+<meta name="twitter:card" content="summary_large_image">
+{% if page.url == '/' or page.url == '/people/' or page.url == '/publications/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ResearchOrganization",
+      "@id": "{{ site.url }}/#lab",
+      "name": "Cryosphere Hydro-Biogeochemistry Lab",
+      "url": "{{ site.url }}/",
+      "parentOrganization": {"@type": "CollegeOrUniversity", "@id": "{{ site.url }}/#scu", "name": "Sichuan University", "alternateName": "四川大学"}
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ site.url }}/people/#chunlin-song",
+      "name": "Chunlin Song",
+      "alternateName": "宋春林",
+      "jobTitle": "Associate Professor",
+      "url": "{{ site.url }}/people/#chunlin-song",
+      "image": "{{ site.url }}/files/images/Chunlin_avatar.jpg",
+      "worksFor": {"@id": "{{ site.url }}/#scu"},
+      "affiliation": {"@id": "{{ site.url }}/#lab"},
+      "knowsAbout": ["Riverine carbon cycling", "Aquatic greenhouse gases", "Permafrost hydrology", "Watershed ecohydrology"],
+      "sameAs": [
+        "https://orcid.org/0000-0003-3627-2350",
+        "https://scholar.google.com/citations?user=ULVszuoAAAAJ",
+        "https://cwrh.scu.edu.cn/info/1049/2222.htm",
+        "https://www.linkedin.com/in/chunlin-song-2669b6350/"
+      ]
+    }{% if page.url == '/publications/' %},
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1126/sciadv.adp0024",
+      "headline": "Inland water greenhouse gas emissions offset the terrestrial carbon sink in the northern cryosphere",
+      "identifier": "doi:10.1126/sciadv.adp0024",
+      "datePublished": "2024",
+      "isPartOf": {"@type": "Periodical", "name": "Science Advances"},
+      "author": [
+        {"@id": "{{ site.url }}/people/#chunlin-song"},
+        {"@type": "Person", "name": "S. Liu"},
+        {"@type": "Person", "name": "G. Wang"},
+        {"@type": "Person", "name": "L. Zhang"},
+        {"@type": "Person", "name": "J. A. Rosentreter"},
+        {"@type": "Person", "name": "G. Zhao"},
+        {"@type": "Person", "name": "X. Sun"},
+        {"@type": "Person", "name": "Y. Yao"},
+        {"@type": "Person", "name": "C. Mu"},
+        {"@type": "Person", "name": "S. Sun"},
+        {"@type": "Person", "name": "Z. Hu"},
+        {"@type": "Person", "name": "S. Lin"},
+        {"@type": "Person", "name": "J. Sun"},
+        {"@type": "Person", "name": "Y. Li"},
+        {"@type": "Person", "name": "Y. Wang"},
+        {"@type": "Person", "name": "Y. Li"},
+        {"@type": "Person", "name": "P. A. Raymond"},
+        {"@type": "Person", "name": "J. Karlsson"}
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1038/s41467-024-44982-0",
+      "headline": "Recent Intensified Erosion and Massive Sediment Deposition in the Tibetan Plateau Rivers",
+      "identifier": "doi:10.1038/s41467-024-44982-0",
+      "datePublished": "2024",
+      "isPartOf": {"@type": "Periodical", "name": "Nature Communications"},
+      "author": [
+        {"@type": "Person", "name": "J. Li"},
+        {"@type": "Person", "name": "G. Wang"},
+        {"@id": "{{ site.url }}/people/#chunlin-song"},
+        {"@type": "Person", "name": "S. Sun"},
+        {"@type": "Person", "name": "J. Ma"},
+        {"@type": "Person", "name": "Y. Wang"},
+        {"@type": "Person", "name": "L. Guo"},
+        {"@type": "Person", "name": "D. Li"}
+      ]
+    }{% endif %}
+  ]
+}
+</script>
+{% endif %}
+{% endif %}

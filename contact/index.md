@@ -1,18 +1,18 @@
 ---
+seo_title: International Research Collaborations | Chunlin Song
+description: Contact Chunlin Song at Sichuan University about joint research on permafrost, rivers, lakes and carbon cycling. 四川大学宋春林课题组国际合作与研究生招生。
 layout: page
 title: Contact
-heading: International collaborations
-description: Collaborate with Chunlin Song at Sichuan University on how glaciers, snow and permafrost shape rivers, lakes and carbon cycling across cold regions.
 ---
 
 
 <div class="contact-columns">
   <section>
-    <h2>Collaborations</h2>
+    <h1>Collaborations</h1>
     <p>We welcome researchers from around the world who study how changes in permafrost, glaciers, and snow affect rivers and lakes.</p>
     <p>How do changes we observe on the Qinghai–Tibet Plateau compare with those in the Arctic or other mountain regions? We’d like to explore this question with colleagues working across different landscapes.</p>
     <p>We’re interested in comparing field observations, analyzing data together and developing joint research proposals on <a href="/research/">cold-region hydrology, sediment transport and carbon cycling</a>.</p>
-    <p>What would you like to investigate together? Send a short note about your study region, methods or research question to Dr. Chunlin Song at <a href="mailto:songchunlin@scu.edu.cn">songchunlin@scu.edu.cn</a>.</p>
+    <p>What would you like to investigate together? Send a short note about your study region, methods or research question to <a href="/people/#chunlin-song">Dr. Chunlin Song</a> at <a href="mailto:songchunlin@scu.edu.cn">songchunlin@scu.edu.cn</a>.</p>
     <p lang="zh-Hans">欢迎世界各地的同行联系宋春林老师，探讨跨区域对比研究、联合数据分析与合作申报科研项目的想法。</p>
   </section>
   <form id="inquiry" hidden>
