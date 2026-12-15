@@ -41,6 +41,13 @@ Collaborative Papers:
 - Mu, C., Lei, P., Mu, M., Zhang, C., Zhou, Z., Song, J., Jia, Y., Fan, C., Peng, X., Zhang, G., Yang, Y., Wang, L., Li, D., **Song, C.,** Wang, G. & Zhang, Z. (2025). Methane emissions from thermokarst lakes must emphasize the ice-melting impact on the Tibetan Plateau. **_Nature Communications_**, 16(1), 2404. <https://doi.org/10.1038/s41467-025-57745-2>
 - Zhu, M., Kuang, X., **Song, C.** Feng, Y., He, Q., Zou, Y., et al. (2024). Glacier-Fed Lakes Are Significant Sinks of Carbon Dioxide in the Southeastern Tibetan Plateau. **_Journal of Geophysical Research: Biogeosciences_**, 129(4). e2023JG007774.
 
+## Research Toolkit
+### Inland water GHG calculations
+
+[https://github.com/songchunlin/Inland-water-GHG-calculations](https://github.com/songchunlin/Inland-water-GHG-calculations)
+
+R script to calculate inland water dissolved greenhouse gas concentrations (CO<sub>2</sub>, CH<sub>4</sub>, N<sub>2</sub>O) and air-water fluxes from raw GC headspace or sensor-collected data. 
+
 ## See more:
 
 ###  [Google Scholar](https://scholar.google.com/citations?user=ULVszuoAAAAJ)

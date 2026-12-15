@@ -36,6 +36,10 @@ Open a photograph, then swipe or use the arrow keys to browse.
     <source type="image/webp" srcset="/media/photos/yrsr_tth.webp">
     <img src="/files/images/thumbs/yrsr_tth.jpg" loading="lazy" alt="River landscape">
   </picture></a>
+  <a href="/files/images/Mount_Yuzhu.jpg"><picture>
+    <source type="image/webp" srcset="/media/photos/Mount_Yuzhu.webp">
+    <img src="/files/images/thumbs/Mount_Yuzhu.jpg" loading="lazy" alt="Mount Yuzhu">
+  </picture></a>
   <a href="/files/images/lakes_icecover.jpg"><picture>
     <source type="image/webp" srcset="/media/photos/lakes_icecover.webp">
     <img src="/files/images/thumbs/lakes_icecover.jpg" loading="lazy" alt="Lake ice cover">
