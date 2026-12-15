@@ -5,6 +5,9 @@ layout: page
 title: Research
 ---
 
+# Motivation
+The degradation of the cryosphere, primarily driven by amplified climate warming, exerts profound impacts on inland waters from the Arctic to the Qinghai-Tibet Plateau. As glaciers retreat, snowpacks diminish, and permafrost thaws, these processes disrupt hydrological regimes, alter erosion and sediment transport, elevate water temperatures, and modify groundwater-surface water interactions. In these waterscape-abundant regions, inland waters serve as critical conduits and reactors of carbon and nutrient cycles. The loss of cryospheric components disrupts carbon cycling, alters nutrient fluxes, and shifts oxygen dynamics in surrounding waterways. These changes frequently trigger increased organic matter release from collapsing cryosphere and drive shifts in aquatic ecosystem metabolism and greenhouse gas dynamics. Collectively, such transformations threaten to fundamentally reshape the structure and function of inland water ecosystems.
+
 # Research Areas
 
 We mainly study two research areas that connect water, sediment, carbon, and greenhouse gases in cryospheric inland waters.
