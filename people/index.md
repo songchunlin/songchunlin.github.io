@@ -4,7 +4,6 @@ description: Meet Chunlin Song, current students and alumni at Sichuan Universit
 title: People
 ---
 
-# People
 
 ## Early-career Faculty
 <picture><source type="image/webp" srcset="/media/photos/Chunlin_avatar.webp"><img src="/files/images/thumbs/Chunlin_avatar.jpg" width="300" height="410" alt="" ></picture>

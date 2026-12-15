@@ -4,7 +4,6 @@ description: Fieldwork, sampling and lab photographs from the Cryosphere Hydro-B
 title: Gallery
 ---
 
-# Gallery
 Open a photograph, then swipe or use the arrow keys to browse.
 
 <div class="photos">

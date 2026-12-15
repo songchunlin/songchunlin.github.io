@@ -141,7 +141,7 @@ summary { padding: .7rem 0; }
 .contact .post { max-width: 1060px; }
 .contact :lang(zh-Hans) { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
 .contact :is(h1,h2) span { color: var(--link); font-size: .7em; font-weight: 400; }
-.contact-columns { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 2rem; }
+.contact-columns { margin-top: 2rem; }
 .contact-columns:has(form:not([hidden])) { display: grid; grid-template-columns: 1.2fr 1fr; gap: 6%; }
 .contact-columns h2 { margin-top: 0; }
 #join-us { scroll-margin-top: 1rem; }

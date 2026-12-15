@@ -3,7 +3,6 @@ layout: page
 description: Explore our research on cold-region hydrology, sediment transport and biogeochemistry, and our greenhouse gas toolkit.
 title: Research
 ---
-# Research Areas
 
 We mainly study two research areas that connect water, sediment, carbon, and greenhouse gases in cryospheric inland waters.
 

@@ -4,7 +4,6 @@ description: Recent papers, student milestones and news from Chunlin Song’s re
 title: News
 ---
 
-# Lab News
 
 ## 2026
 
