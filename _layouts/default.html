@@ -1,82 +1,41 @@
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en-us">
-  <head>
-    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
-    <meta name="description" content="This is Chunlin Song's Lab Website">
-    <meta name="author" content="{{ site.author }}" />
-    <title>
-      {% if page.title %}
-        {{ page.title }} | Cryosphere Hydro-Biogeochemistry Lab
-      {% else %}
-        Chunlin Song Group
-      {% endif %}
-    </title>    
-    <link rel="shortcut icon" href="/favicon.png">
-    <link href="{{ site.url }}/feed/" rel="alternate" title="{{ site.author }}" type="application/atom+xml" />
-    <link rel="stylesheet" href="/media/css/style.css">
-    <link rel="stylesheet" href="/media/css/highlight.css">
-    <script type="text/javascript" src="/media/js/jquery-1.7.1.min.js"></script>
-    <link href="/media/css/lightbox.css" rel="stylesheet" />
-  </head>
-  
-  <body>
-    <div id="container">
-      <div id="main" role="main">
- <header class="site-header">
-  <div class="header-container">
-    <h1 class="site-title">
-      <a href="{{ site.url }}/">Cryosphere Hydro-Biogeochemistry Lab
-      <br>
-    <span style="font-size: 100%; font-weight: normal; color: #87A1A1;">
-      at Sichuan University
-    </span>
-  </a>
-    </h1>
-    <nav class="nav-menu">
-      <ul class="nav pills">
-        <li><a href="https://songchunlin.net">Home</a></li>        
-        <li><a href="{{ site.url }}/people/">People</a></li>
-        <li><a href="{{ site.url }}/research/">Research</a></li>
-        <li><a href="{{ site.url }}/publications/">Publications</a></li>
-        <li><a href="{{ site.url }}/news/">News</a></li>
-        <li><a href="{{ site.url }}/gallery/">Gallery</a></li>
-
-      </ul>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}Cryosphere Hydro-Biogeochemistry Lab | Sichuan University</title>
+  <meta name="author" content="Chunlin Song">
+  <meta name="description" content="{{ page.description | default: 'Chunlin Song’s research group at Sichuan University studies inland waters in a changing cryosphere.' | escape }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/media/css/style.css">
+  <script defer src="/media/js/site.js"></script>
+  {% if page.title == 'Gallery' %}<script defer src="/media/js/gallery.js"></script>{% endif %}
+</head>
+<body class="{{ page.title | default: 'home' | downcase | escape }}">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="/">Cryosphere Hydro-Biogeochemistry Lab
+      <span>at Sichuan University</span>
+    </a>
+    <button hidden aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      {% assign sections = 'Home,People,Research,Publications,News,Gallery' | split: ',' %}
+      {% for section in sections %}
+        {% assign path = section | downcase | prepend: '/' | append: '/' %}
+        {% if section == 'Home' %}{% assign path = '/' %}{% endif %}
+        <a href="{{ path }}"{% if page.url == path %} aria-current="page"{% endif %}>{{ section }}</a>
+      {% endfor %}
     </nav>
-  </div>
-</header>
-
-        <article class="content">
-        {{ content }}
-        </article>
-<div style="text-align: center;"><script>
-  (function() {
-    var cx = '006295899379521077361:pwotjnjztng';
-    var gcse = document.createElement('script');
-    gcse.type = 'text/javascript';
-    gcse.async = true;
-    gcse.src = 'https://cse.google.com/cse.js?cx=' + cx;
-    var s = document.getElementsByTagName('script')[0];
-    s.parentNode.insertBefore(gcse, s);
-  })();
-</script>
-<gcse:search></gcse:search>
-</div>
-      </div>
-    </div>
-    <script type="text/javascript">
-      var _gaq = _gaq || [];
-      _gaq.push(['_setAccount', 'UA-49016899-1']);
-      _gaq.push(['_trackPageview']);
-      (function() {
-        var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-        ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-        var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-      })();
-    </script>
-    <script src="/media/js/lightbox.js"></script>
-    </body>
-    <footer>
-      <p><center><small>Copyright © Chunlin Song, Sichuan University, 2020-2026. All rights reserved. </small></center></p>
-    </footer>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer>
+    <details>
+      <summary>Search this site</summary>
+      <div class="gcse-search"></div>
+      <a href="https://www.google.com/search?q=site%3Asongchunlin.net">Search on Google</a>
+    </details>
+    <small>© 2020–{{ site.time | date: "%Y" }} Chunlin Song, Sichuan University. All rights reserved.</small>
+  </footer>
+</body>
 </html>

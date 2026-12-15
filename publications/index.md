@@ -1,5 +1,6 @@
 ---
 layout: page
+description: Selected publications by Chunlin Song and collaborators on inland waters and the changing cryosphere.
 title: Publications
 ---
 

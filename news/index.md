@@ -1,5 +1,6 @@
 ---
 layout: page
+description: Recent papers, student milestones and news from Chunlin Song’s research group.
 title: News
 ---
 

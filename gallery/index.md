@@ -1,110 +1,113 @@
 ---
 layout: page
+description: Fieldwork, sampling and lab photographs from the Cryosphere Hydro-Biogeochemistry Lab.
 title: Gallery
 ---
 
 # Gallery
-### Click any photo and use the left and right arrow keys to browse.
+Open a photograph, then swipe or use the arrow keys to browse.
 
-
-<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-start;">
-
-<a href="/files/images/fhs_2rts.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-    <img src="/files/images/thumbs/fhs_2rts.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-  </a>
-  
- <a href="/files/images/fhs_rts.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-    <img src="/files/images/thumbs/fhs_rts.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-  </a>
-
-<a href="/files/images/fhs_groundice.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/fhs_groundice.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-  <a href="/files/images/fhs_bubble.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-    <img src="/files/images/thumbs/fhs_bubble.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-  </a>
-  
- <a href="/files/images/fhs_stream.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/fhs_stream.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-  
-  <a href="/files/images/yrsr_qml.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-    <img src="/files/images/thumbs/yrsr_qml.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-  </a>
-  
-  <a href="/files/images/yrsr_tth.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-    <img src="/files/images/thumbs/yrsr_tth.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-  </a>
- 
- 
-<a href="/files/images/lakes_icecover.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/lakes_icecover.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/lake_sample.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/lake_sample.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/pond_sample.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/pond_sample.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/tplake_boat.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/tplake_boat.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/yang_field.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/yang_field.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/chunlin_filed.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/chunlin_filed.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/chunlin_filed2.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/chunlin_filed2.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/chunlin_yang.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/chunlin_yang.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/sw_stream_field.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/sw_stream_field.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/team_field.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/team_field.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/fhs_winter_field.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/fhs_winter_field.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/yuhao_field.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/yuhao_field.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/chunlin_field4.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/chunlin_field4.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/chunlin_qndxlt.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/chunlin_qndxlt.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-
-<a href="/files/images/chunlin_iugg.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/chunlin_iugg.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-<a href="/files/images/yuhao_jinwang.jpg" data-lightbox="gallery" data-title="" style="width: 24%;">
-  <img src="/files/images/thumbs/yuhao_jinwang.jpg" class="gallery-thumb" loading="lazy" alt="" style="width: 100%; height: 180px; object-fit: cover; display: block;" />
-</a>
-
-
-
-
-  <!-- Continue as needed -->
+<div class="photos">
+  <a href="/files/images/fhs_2rts.jpg"><picture>
+    <source type="image/webp" srcset="/media/photos/fhs_2rts.webp">
+    <img src="/files/images/thumbs/fhs_2rts.jpg" loading="lazy" alt="Thaw slumps">
+  </picture></a>
+  <a href="/files/images/fhs_rts.jpeg"><picture>
+    <source type="image/webp" srcset="/media/photos/fhs_rts.webp">
+    <img src="/files/images/thumbs/fhs_rts.jpg" loading="lazy" alt="Thaw slump">
+  </picture></a>
+  <a href="/files/images/fhs_groundice.jpeg"><picture>
+    <source type="image/webp" srcset="/media/photos/fhs_groundice.webp">
+    <img src="/files/images/thumbs/fhs_groundice.jpg" loading="lazy" alt="Ground ice">
+  </picture></a>
+  <a href="/files/images/fhs_bubble.jpeg"><picture>
+    <source type="image/webp" srcset="/media/photos/fhs_bubble.webp">
+    <img src="/files/images/thumbs/fhs_bubble.jpg" loading="lazy" alt="Bubbles">
+  </picture></a>
+  <a href="/files/images/fhs_stream.jpeg"><picture>
+    <source type="image/webp" srcset="/media/photos/fhs_stream.webp">
+    <img src="/files/images/thumbs/fhs_stream.jpg" loading="lazy" alt="Stream">
+  </picture></a>
+  <a href="/files/images/yrsr_qml.jpeg"><picture>
+    <source type="image/webp" srcset="/media/photos/yrsr_qml.webp">
+    <img src="/files/images/thumbs/yrsr_qml.jpg" loading="lazy" alt="Yellow River source region">
+  </picture></a>
+  <a href="/files/images/yrsr_tth.jpeg"><picture>
+    <source type="image/webp" srcset="/media/photos/yrsr_tth.webp">
+    <img src="/files/images/thumbs/yrsr_tth.jpg" loading="lazy" alt="River landscape">
+  </picture></a>
+  <a href="/files/images/lakes_icecover.jpg"><picture>
+    <source type="image/webp" srcset="/media/photos/lakes_icecover.webp">
+    <img src="/files/images/thumbs/lakes_icecover.jpg" loading="lazy" alt="Lake ice cover">
+  </picture></a>
+  <a href="/files/images/lake_sample.jpg"><picture>
+    <source type="image/webp" srcset="/media/photos/lake_sample.webp">
+    <img src="/files/images/thumbs/lake_sample.jpg" loading="lazy" alt="Lake sampling">
+  </picture></a>
+  <a href="/files/images/pond_sample.jpg"><picture>
+    <source type="image/webp" srcset="/media/photos/pond_sample.webp">
+    <img src="/files/images/thumbs/pond_sample.jpg" loading="lazy" alt="Pond sampling">
+  </picture></a>
+  <a href="/files/images/tplake_boat.jpg"><picture>
+    <source type="image/webp" srcset="/media/photos/tplake_boat.webp">
+    <img src="/files/images/thumbs/tplake_boat.jpg" loading="lazy" alt="Lake fieldwork by boat">
+  </picture></a>
+  <a href="/files/images/yang_field.jpg"><picture>
+    <source type="image/webp" srcset="/media/photos/yang_field.webp">
+    <img src="/files/images/thumbs/yang_field.jpg" loading="lazy" alt="Yang in the field">
+  </picture></a>
+  <a href="/files/images/chunlin_filed.jpeg"><picture>
+    <source type="image/webp" srcset="/media/photos/chunlin_filed.webp">
+    <img src="/files/images/thumbs/chunlin_filed.jpg" loading="lazy" alt="Chunlin in the field">
+  </picture></a>
+  <a href="/files/images/chunlin_filed2.jpeg"><picture>
+    <source type="image/webp" srcset="/media/photos/chunlin_filed2.webp">
+    <img src="/files/images/thumbs/chunlin_filed2.jpg" loading="lazy" alt="Chunlin during fieldwork">
+  </picture></a>
+  <a href="/files/images/chunlin_yang.jpeg"><picture>
+    <source type="image/webp" srcset="/media/photos/chunlin_yang.webp">
+    <img src="/files/images/thumbs/chunlin_yang.jpg" loading="lazy" alt="Chunlin and Yang">
+  </picture></a>
+  <a href="/files/images/sw_stream_field.jpg"><picture>
+    <source type="image/webp" srcset="/media/photos/sw_stream_field.webp">
+    <img src="/files/images/thumbs/sw_stream_field.jpg" loading="lazy" alt="Stream fieldwork">
+  </picture></a>
+  <a href="/files/images/team_field.jpeg"><picture>
+    <source type="image/webp" srcset="/media/photos/team_field.webp">
+    <img src="/files/images/thumbs/team_field.jpg" loading="lazy" alt="Field team">
+  </picture></a>
+  <a href="/files/images/fhs_winter_field.jpg"><picture>
+    <source type="image/webp" srcset="/media/photos/fhs_winter_field.webp">
+    <img src="/files/images/thumbs/fhs_winter_field.jpg" loading="lazy" alt="Winter fieldwork">
+  </picture></a>
+  <a href="/files/images/yuhao_field.jpg"><picture>
+    <source type="image/webp" srcset="/media/photos/yuhao_field.webp">
+    <img src="/files/images/thumbs/yuhao_field.jpg" loading="lazy" alt="Yuhao in the field">
+  </picture></a>
+  <a href="/files/images/chunlin_field4.jpeg"><picture>
+    <source type="image/webp" srcset="/media/photos/chunlin_field4.webp">
+    <img src="/files/images/thumbs/chunlin_field4.jpg" loading="lazy" alt="Fieldwork with Chunlin">
+  </picture></a>
+  <a href="/files/images/chunlin_qndxlt.jpg"><picture>
+    <source type="image/webp" srcset="/media/photos/chunlin_qndxlt.webp">
+    <img src="/files/images/thumbs/chunlin_qndxlt.jpg" loading="lazy" alt="Chunlin at QNDXLT">
+  </picture></a>
+  <a href="/files/images/chunlin_iugg.jpeg"><picture>
+    <source type="image/webp" srcset="/media/photos/chunlin_iugg.webp">
+    <img src="/files/images/thumbs/chunlin_iugg.jpg" loading="lazy" alt="Chunlin at IUGG">
+  </picture></a>
+  <a href="/files/images/yuhao_jinwang.jpg"><picture>
+    <source type="image/webp" srcset="/media/photos/yuhao_jinwang.webp">
+    <img src="/files/images/thumbs/yuhao_jinwang.jpg" loading="lazy" alt="Yuhao and Jinwang">
+  </picture></a>
 </div>
+
+<dialog aria-label="Photo viewer">
+  <img alt="">
+  <div>
+    <button class="prev" aria-label="Previous photo">←</button>
+    <output></output>
+    <button class="next" aria-label="Next photo">→</button>
+    <button class="close">Close</button>
+  </div>
+</dialog>
