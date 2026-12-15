@@ -1,12 +1,19 @@
 ---
 layout: default
+slideshow: true
 ---
 
-<div class="hero">
+<div class="hero" role="region" aria-label="Research landscapes" aria-roledescription="carousel">
   <picture>
     <source type="image/webp" srcset="/media/photos/river-800.webp 800w, /media/photos/river-1440.webp 1440w, /media/photos/river-2160.webp 2160w" sizes="100vw">
     <img src="/media/photos/river.jpg" width="1440" height="600" fetchpriority="high" alt="Yellow River source region">
   </picture>
+  <div class="slide-controls" hidden>
+    <button type="button" class="playback" aria-label="Pause slideshow">Ⅱ</button>
+    <button type="button" class="back" aria-label="Previous photograph">‹</button>
+    <div class="dots"></div>
+    <button type="button" class="forward" aria-label="Next photograph">›</button>
+  </div>
   <h1>Decoding the impacts of cryosphere change on inland waters</h1>
 </div>
 
