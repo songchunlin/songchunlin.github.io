@@ -111,7 +111,7 @@ li::marker { color: var(--navy); }
 .publications li { margin-block: 1.4em; }
 .publications sup { line-height: 0; }
 .person { display: flex; gap: 1.4rem; align-items: center; margin: 1.6rem 0; }
-.people img { display: block; width: clamp(96px,18vw,150px); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 5px; }
+.people img { display: block; width: clamp(96px,18vw,150px); height: auto; border-radius: 5px; }
 .people .post > picture { float: left; margin: .35em 1.3em .8em 0; }
 .gallery .post { max-width: none; }
 .photos { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(240px, 46%),1fr)); gap: .85rem; }

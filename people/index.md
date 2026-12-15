@@ -7,7 +7,7 @@ title: People
 # People
 
 ## Early-career Faculty
-<picture><source type="image/webp" srcset="/media/photos/Chunlin_avatar.webp"><img src="/files/images/thumbs/Chunlin_avatar.jpg" width="150" height="150" alt="" ></picture>
+<picture><source type="image/webp" srcset="/media/photos/Chunlin_avatar.webp"><img src="/files/images/thumbs/Chunlin_avatar.jpg" width="300" height="410" alt="" ></picture>
 **Associate Professor, Dr. Chunlin Song 宋春林**
 
 State Key Laboratory of Hydraulics and Mountain River Engineering, College of Water Resources and Hydropower, Sichuan University
@@ -34,7 +34,7 @@ Research interest: Riverine carbon cycle, aquatic greenhouse gases, permafrost h
 
 ## Doctoral Students
 <div class="person">
-  <picture><source type="image/webp" srcset="/media/photos/male.webp"><img src="/files/images/male.jpg" width="150" height="150" alt="" loading="lazy"></picture>
+  <picture><source type="image/webp" srcset="/media/photos/male.webp"><img src="/files/images/male.jpg" width="300" height="300" alt="" loading="lazy"></picture>
   <div>Hongqiao Chen 陈虹桥<br>
   PhD student (2026-present)<br>
   Joint mentoring with Prof. Genxu Wang<br>
@@ -43,14 +43,14 @@ Research interest: Riverine carbon cycle, aquatic greenhouse gases, permafrost h
 
 ## Master's Students
 <div class="person">
-  <picture><source type="image/webp" srcset="/media/photos/mingxuan.webp"><img src="/files/images/thumbs/mingxuan.jpeg" width="150" height="150" alt="" loading="lazy"></picture>
+  <picture><source type="image/webp" srcset="/media/photos/mingxuan.webp"><img src="/files/images/thumbs/mingxuan.jpeg" width="300" height="437" alt="" loading="lazy"></picture>
   <div>Mingxuan Ran 冉名轩<br>
   Graduate student (2025-present)<br>
   Email: mingxuanran@stu.scu.edu.cn</div>
 </div>
 
 <div class="person">
-  <picture><source type="image/webp" srcset="/media/photos/qiongwei.webp"><img src="/files/images/thumbs/qiongwei.jpg" width="150" height="150" alt="" loading="lazy"></picture>
+  <picture><source type="image/webp" srcset="/media/photos/qiongwei.webp"><img src="/files/images/thumbs/qiongwei.jpg" width="300" height="362" alt="" loading="lazy"></picture>
   <div>Qiongwei Gu 顾琼薇<br>
   Graduate student (2024-present)<br>
   Email: guqiongwei@stu.scu.edu.cn</div>
@@ -64,21 +64,21 @@ Research interest: Riverine carbon cycle, aquatic greenhouse gases, permafrost h
 ## Lab Alumni
 ### Doctoral Students
 <div class="person">
-  <picture><source type="image/webp" srcset="/media/photos/yang.webp"><img src="/files/images/thumbs/yang.jpg" width="150" height="150" alt="" loading="lazy"></picture>
+  <picture><source type="image/webp" srcset="/media/photos/yang.webp"><img src="/files/images/thumbs/yang.jpg" width="300" height="431" alt="" loading="lazy"></picture>
   <div>Yang Li 李阳<br>
   PhD student (2020-2025)<br>
   Joint mentoring with Prof. Genxu Wang<br></div>
 </div>
 
 <div class="person">
-  <picture><source type="image/webp" srcset="/media/photos/jinlong.webp"><img src="/files/images/thumbs/jinlong.jpg" width="150" height="150" alt="" loading="lazy"></picture>
+  <picture><source type="image/webp" srcset="/media/photos/jinlong.webp"><img src="/files/images/thumbs/jinlong.jpg" width="300" height="373" alt="" loading="lazy"></picture>
   <div>Jinlong Li 李金龙<br>
   PhD student (2021-2025)<br> 
   Joint mentoring with Prof. Genxu Wang<br></div>
 </div>
 
 <div class="person">
-<picture><source type="image/webp" srcset="/media/photos/zhiwei.webp"><img src="/files/images/zhiwei.jpg" width="150" height="150" alt="" loading="lazy"></picture>
+<picture><source type="image/webp" srcset="/media/photos/zhiwei.webp"><img src="/files/images/zhiwei.jpg" width="300" height="295" alt="" loading="lazy"></picture>
   <div>Zhiwei Wang 王志伟<br>
  PhD student (2020-2024)<br>
  Joint mentoring with Prof. Genxu Wang</div>
@@ -88,25 +88,25 @@ Research interest: Riverine carbon cycle, aquatic greenhouse gases, permafrost h
 
 ### Masters Students
 <div class="person">
-  <picture><source type="image/webp" srcset="/media/photos/jiali.webp"><img src="/files/images/thumbs/jiali.jpg" width="150" height="150" alt="" loading="lazy"></picture>
+  <picture><source type="image/webp" srcset="/media/photos/jiali.webp"><img src="/files/images/thumbs/jiali.jpg" width="300" height="409" alt="" loading="lazy"></picture>
   <div>Jiali Ding 丁佳丽<br>
   Graduate student (2023-2026)<br></div>
 </div>
 
 <div class="person">
-  <picture><source type="image/webp" srcset="/media/photos/yuhao.webp"><img src="/files/images/thumbs/yuhao.jpg" width="150" height="150" alt="" loading="lazy"></picture>
+  <picture><source type="image/webp" srcset="/media/photos/yuhao.webp"><img src="/files/images/thumbs/yuhao.jpg" width="300" height="400" alt="" loading="lazy"></picture>
   <div>Yuhao Li 李宇灏<br>
   Graduate student (2022-2025)<br></div>
 </div>
 
 <div class="person">
-  <picture><source type="image/webp" srcset="/media/photos/ying.webp"><img src="/files/images/thumbs/ying.jpg" width="150" height="150" alt="" loading="lazy"></picture>
+  <picture><source type="image/webp" srcset="/media/photos/ying.webp"><img src="/files/images/thumbs/ying.jpg" width="300" height="443" alt="" loading="lazy"></picture>
   <div>Ying Wang 王莹<br>
   Graduate student (2021-2024)</div>
 </div>
 
 <div class="person">
-  <picture><source type="image/webp" srcset="/media/photos/silu.webp"><img src="/files/images/thumbs/silu.jpg" width="150" height="150" alt="" loading="lazy"></picture>
+  <picture><source type="image/webp" srcset="/media/photos/silu.webp"><img src="/files/images/thumbs/silu.jpg" width="300" height="436" alt="" loading="lazy"></picture>
   <div>Silu Ye 叶思露<br>
   Graduate student (2020-2023)</div>
 </div>
