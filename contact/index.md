@@ -6,12 +6,11 @@ heading: International collaborations
 description: Collaborate with Chunlin Song at Sichuan University on how glaciers, snow and permafrost shape rivers, lakes and carbon cycling across cold regions.
 ---
 
-# International collaborations <span lang="zh-Hans">国际合作</span>
 
 <div class="contact-columns">
   <section>
-    <h2>Work with us</h2>
-    <p>We welcome researchers from around the world who study how changes in glaciers, snow and permafrost affect rivers and lakes.</p>
+    <h2>Collaborations</h2>
+    <p>We welcome researchers from around the world who study how changes in permafrost, glaciers, and snow affect rivers and lakes.</p>
     <p>How do changes we observe on the Qinghai–Tibet Plateau compare with those in the Arctic or other mountain regions? We’d like to explore this question with colleagues working across different landscapes.</p>
     <p>We’re interested in comparing field observations, analyzing data together and developing joint research proposals on <a href="/research/">cold-region hydrology, sediment transport and carbon cycling</a>.</p>
     <p>What would you like to investigate together? Send a short note about your study region, methods or research question to Dr. Chunlin Song at <a href="mailto:songchunlin@scu.edu.cn">songchunlin@scu.edu.cn</a>.</p>
@@ -42,7 +41,7 @@ description: Collaborate with Chunlin Song at Sichuan University on how glaciers
     <h2>Join Us <span lang="zh-Hans">研究生招生</span></h2>
     <div lang="zh-Hans">
       <p><strong>目前暂无硕士或博士研究生招生名额。</strong></p>
-      <p>课题组通常每年招收硕士研究生和博士研究生各一名。具有遥感、地理信息系统、地理科学、水文与水资源、湖沼学、地质学或环境科学等相关专业背景的同学优先。</p>
+      <p>课题组通常每年招收博士研究生（包括直博生）和硕士研究生各一名。欢迎具有遥感、地理信息系统、地理科学、水文学及水资源、湖沼学、地质学或环境科学等相关专业背景的同学报考。</p>
     </div>
     <div lang="en">
       <p><strong>There are currently no openings for master’s or PhD students.</strong></p>

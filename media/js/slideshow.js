@@ -15,7 +15,7 @@
     ['zhaqu', 'The Zhaqu River winding through a mountain valley']
   ];
   let current = 0;
-  let playing = !reduced.matches;
+  let playing = true;
   let timer;
   let request = 0;
   let fade;
@@ -38,17 +38,16 @@
 
   function setPlaying(value) {
     playing = value;
-    playback.textContent = playing ? 'Ⅱ' : '▶';
-    playback.setAttribute('aria-label', playing ? 'Pause slideshow' : 'Play slideshow');
+    playback.textContent = playing ? 'Pause' : 'Resume';
+    playback.setAttribute('aria-label', playing ? 'Pause slideshow' : 'Resume slideshow');
     schedule();
   }
 
   async function show(index, automatic = false) {
     clearTimeout(timer);
     const id = ++request;
-    if (!automatic) setPlaying(false);
     const next = (index + photos.length) % photos.length;
-    if (next === current) return;
+    if (next === current) return schedule();
 
     const [file, description] = photos[next];
     const image = new Image();
@@ -69,7 +68,8 @@
     // Keep the outgoing photo opaque under the incoming one to avoid a dark flash.
     if (fade) fade.finish();
     picture.querySelector('source')?.remove();
-    const previous = picture.querySelector('img');
+    const previous = picture.lastElementChild;
+    while (picture.firstElementChild !== previous) picture.firstElementChild.remove();
     previous.alt = '';
     picture.append(image);
     current = next;
@@ -106,7 +106,6 @@
     }
   });
   document.addEventListener('visibilitychange', schedule);
-  reduced.addEventListener('change', () => setPlaying(false));
   dots[0].setAttribute('aria-current', 'true');
   controls.hidden = false;
   setPlaying(playing);

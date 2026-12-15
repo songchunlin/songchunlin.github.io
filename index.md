@@ -9,7 +9,7 @@ slideshow: true
     <img src="/media/photos/river.jpg" width="1440" height="600" fetchpriority="high" alt="Yellow River source region">
   </picture>
   <div class="slide-controls" hidden>
-    <button type="button" class="playback" aria-label="Pause slideshow">Ⅱ</button>
+    <button type="button" class="playback" aria-label="Pause slideshow">Pause</button>
     <button type="button" class="back" aria-label="Previous photograph">‹</button>
     <div class="dots"></div>
     <button type="button" class="forward" aria-label="Next photograph">›</button>

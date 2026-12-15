@@ -71,7 +71,7 @@ button { background: white; border: 1px solid var(--subtitle); border-radius: 6p
   padding: 0;
   font: 26px/1 var(--sans);
 }
-.slide-controls .playback { font-size: 15px; }
+.slide-controls .playback { width: 68px; font-size: 13px; border-radius: 22px; }
 .slide-controls button:focus-visible { outline: 2px solid white; outline-offset: -3px; }
 .slide-controls button:hover { background: #ffffff26; }
 .dots button { min-width: clamp(22px, 4vw, 28px); }
@@ -87,7 +87,7 @@ button { background: white; border: 1px solid var(--subtitle); border-radius: 6p
 .dots [aria-current]::before { background: white; }
 @media (max-width: 600px) {
   .hero { padding-block: 4rem; }
-  .dots button { min-width: min(24px, calc((100vw - 144px) / 8)); }
+  .dots button { min-width: min(24px, calc((100vw - 168px) / 8)); }
 }
 h1,h2,h3 { color: var(--navy); line-height: 1.23; text-wrap: balance; clear: both; }
 h1 { font-size: clamp(2rem,4vw,2.9rem); font-weight: normal; margin: .8em 0 .6em; }
