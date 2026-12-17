@@ -5,10 +5,10 @@
   const playback = controls.querySelector('.playback');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const photos = [
-    ['river', 'Yellow River source region'],
     ['fhs_winter', 'Snow-dusted mountain ridges in winter'],
     ['beiluhe_ponds', 'Ponds scattered across the Beiluhe grasslands'],
     ['chumar', 'The Chumar River winding past sediment bars'],
+    ['river', 'Yellow River source region'],
     ['longbao', 'Wetland channels at Longbao beneath summer clouds'],
     ['sewuhe', 'A bridge across the braided Sewuhe River'],
     ['tuotuohe', 'Braided channels of the Tuotuohe River'],

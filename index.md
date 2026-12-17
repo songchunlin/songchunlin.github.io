@@ -7,8 +7,8 @@ slideshow: true
 
 <div class="hero" role="region" aria-label="Research landscapes" aria-roledescription="carousel">
   <picture>
-    <source type="image/webp" srcset="/media/photos/river-800.webp 800w, /media/photos/river-1440.webp 1440w, /media/photos/river-2160.webp 2160w" sizes="100vw">
-    <img src="/media/photos/river.jpg" width="1440" height="600" fetchpriority="high" alt="The Yellow River winding across the Qinghai–Tibet Plateau">
+    <source type="image/webp" srcset="/media/photos/fhs_winter-800.webp 800w, /media/photos/fhs_winter-1440.webp 1440w, /media/photos/fhs_winter-2160.webp 2160w" sizes="100vw">
+    <img src="/media/photos/fhs_winter.jpg" width="1440" height="670" fetchpriority="high" alt="Snow-dusted mountain ridges in winter">
   </picture>
   <div class="slide-controls" hidden>
     <button type="button" class="playback" aria-label="Pause slideshow">
