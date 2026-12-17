@@ -19,7 +19,7 @@
     </a>
     <button hidden aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" aria-label="Main">
-      {% assign sections = 'People,Research,Publications,News,Gallery,Contact' | split: ',' %}
+      {% assign sections = 'Research,People,Publications,News,Gallery,Contact' | split: ',' %}
       {% for section in sections %}
         {% assign path = section | downcase | prepend: '/' | append: '/' %}
         <a href="{{ path }}"{% if page.url == path %} aria-current="page"{% endif %}>{% if section == 'Contact' %}Connect{% else %}{{ section }}{% endif %}</a>
